@@ -1,0 +1,21 @@
+{
+  "base": "RemakeAds 1.0.0 portable runtime",
+  "source_sha256_before_adaptation": {
+    "lib/provider-input-core.mjs": "588875c980f1dc7b06ef75d1839c121c71a940017701ec637c13ccc8c7b7a6e4",
+    "lib/source-remake-policy.mjs": "44c3a9c4be225c60e9d5697d805f34a37a77808622b611489a11e03f597690c4",
+    "lib/source-audio-replacement.mjs": "8f9c4db064256c18d74ee41664c4f7695663c72c08dac725b758db522fdc2227",
+    "lib/canonical-json.ts": "7aab3a9e1d7adc62cc728c738e9962a0e643145acb4839e7ce3eca377caec027",
+    "lib/source-audio-analysis.ts": "70635a7b442b39bf8cbfae27718e2b757e0d543a48369f64aaed0c62e66bf6c2",
+    "lib/source-replication-contract.ts": "0291a4d0a81d49a8e91926446057f93a1e8318e4b0a8cc457539640fe307f31c",
+    "lib/source-full-ai-plan.ts": "a3e3160bcd95ad70d6e935948e621260540f48cfda5caa68967ba1a7792f0a12",
+    "lib/grok-v2-contract.mjs": "939b17121efef1ced2c1a479e844afb1010b9ae462e4ff17a5ad44e838c12ddc",
+    "lib/product-replacement-plan.ts": "689c2471054734f250f735062303324176c85e83952746405c6c87f31c656d5b",
+    "lib/native-video-audio.ts": "43fc2f4db8e526d9635d499b0bfee8594981871d0345dd1c35a35d05c79ca74e",
+    "lib/source-audio-preparation.ts": "b45b121ff7e26012bf99a75e93909d7c0f1078d1be88ea07d754bdadf2cfc8bd",
+    "lib/grok-v3-contract.mjs": "3b8a28190ff252bc5fb7cd7812cba1a52b4b09341251a667ec5e68213c718635",
+    "lib/product-photos.ts": "25138e79116c072dd46ff3e38ca1b3e39072c62c0c4ebbf262f4ffc3094fee89",
+    "cloudflare/media-container/video-geometry.mjs": "ec108dad78ef45d2b430fb4762d12e025defd73b801321c40ddeb24967390fed",
+    "cloudflare/media-container/video-geometry.d.mts": "04d4b02b61b232db8cb6518c89618dd4715eab4e998ca06e7cbeb53b64321a9f",
+    "cloudflare/media-container/frame-interpolation.mjs": "ee679bca561bfa71296f0ea1324e9ce92c25445feef7592be04fc3425bd81af7"
+  }
+}

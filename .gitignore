@@ -1,0 +1,9 @@
+node_modules/
+skills/remakeads/scripts/engine.mjs
+.env*
+provider.json
+projects/
+*.mp4
+*.mov
+*.zip
+.DS_Store
